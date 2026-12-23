@@ -19,8 +19,8 @@ Other operating systems may work but have not been fully tested.
 2. Clone the repository or download.
 
     ```bat
-    git clone https://github.com/integersys/Google-Image-Scraper.git
-    cd Google-Image-Scraper
+    git clone https://github.com/integersys/Google-Image-Scraper-Revised.git
+    cd Google-Image-Scraper-Revised
     ```
 
 3. Create the directory used by the automatic ChromeDriver downloader.
@@ -46,7 +46,7 @@ The correct ChromeDriver is downloaded automatically when one is not already ava
 
 ## Configuration
 
-The changable settings are located near the bottom of `main.py`.
+The changeable settings are located near the bottom of `main.py`.
 
 | Setting | Description |
 | --- | --- |
